@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="EE432.Core/EE432.Core/EE432.Core.csproj" />
+  <Project Path="EE432.Desktop/EE432.Desktop/EE432.Desktop.csproj" />
+  <Project Path="EEnnn.Core/EEnnn.Core/EEnnn.Core.csproj" />
+</Solution>

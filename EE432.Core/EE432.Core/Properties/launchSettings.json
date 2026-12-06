@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "WSL": {
+      "commandName": "WSL",
+      "commandLineArgs": "\"{OutDir}/EE432.Core.dll\" /TCPClient 127.0.0.1 10000"
+    },
+    "Profile 1": {
+      "commandName": "Executable",
+      "executablePath": "C:\\Software\\EE432.Core\\bin\\Debug\\net8.0\\EE432.Core.exe",
+      "commandLineArgs": "/TCPClient 127.0.0.1 10000 127.0.0.1 10001"
+    }
+  }
+}

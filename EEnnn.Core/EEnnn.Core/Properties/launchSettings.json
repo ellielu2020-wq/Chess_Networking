@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "EEnnn.Core": {
+      "commandName": "Project",
+      "commandLineArgs": "/SerialPortManager /ConnectAndCollect COM14"
+    }
+  }
+}
